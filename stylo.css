@@ -1,0 +1,228 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.titulo{
+    text-align:center;
+    color:#ffffff;
+    margin-top:50px;
+    margin-bottom:30px;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background: rgba(0, 0, 0, 0.87) ;
+}
+
+.cabecalho{
+    display: flex;
+    justify-self: unset;
+    color: rgb(3, 18, 36);
+
+}
+.cabecalho h1{
+    line-height: 1.8;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    gap:40px
+
+}
+
+.menu a{
+    text-decoration:none;
+    color:rgb(37, 43, 124);
+    border-bottom: 4px solid;
+}
+.menu h2{
+    line-height: 1.8;
+
+}
+
+.banner {
+    width: 100%;
+}
+
+.banner img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+
+.sobre{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    color: #fff;
+    padding: 50px;
+    border-bottom: 2px solid white;
+    flex-wrap: wrap;
+}
+.sobre h3{
+    color: #adb3c9d7;
+
+}
+
+.texto{
+    flex: 1;
+    min-width: 300px;
+    text-align: justify;
+}
+.logo {
+    width: 400px;
+    height: auto;
+}
+
+.cards h1{
+    justify-content: center;
+    line-height: 1.8;
+    color: rgb(34, 34, 88);
+}
+
+.cards{
+    padding: 20px;
+    display:flex;
+    justify-content:center;
+    gap:100px;
+    margin:40px;
+     border-bottom: 5px solid;
+    
+}
+
+.card{
+    width:300px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    
+}
+.card img{
+    width:100%;
+    height:auto;
+    border-radius:8px;
+}
+input,
+textarea {
+    width: 70%;
+}
+.bnt {
+    display: inline-block;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.bnt:hover {
+    background-color: #0b5ed7;
+}
+
+
+.pelicula{
+      display: flex;
+   align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    color: rgb(250, 250, 250);
+    padding: 50px;
+    border-bottom: 2px solid;
+}
+.pelicula h3{
+    color: #adb3c9d7;
+
+}
+.pelicula img{
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+.texto {
+    flex: 1;
+    text-align: justify;
+}
+form{
+    padding: 30px;
+    width:60%;
+    margin:auto;
+
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    color: blue;
+}
+form{
+    line-height: 1.8;
+}
+.form button{
+display: inline-block;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+footer {
+    background-color: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+@media (max-width:1024px){
+
+.cards{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+
+}
+
+body{
+
+    font-size:18px;
+
+}
+
+}@media (max-width:767px){
+
+.menu{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.cards{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+}
+
+form{
+
+    width:100%;
+
+}
+
+body{
+
+    padding:10px;
+
+}
+
+}
